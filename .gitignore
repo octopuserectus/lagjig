@@ -1,0 +1,10 @@
+build*/
+pico_sdk_import.cmake
+how_to_build.txt
+
+# Captures and the plots made from them. A capture belongs to the rig and the
+# session it came off, not to the repo.
+captures/*
+!captures/.gitkeep
+
+__pycache__/
